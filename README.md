@@ -12,9 +12,9 @@ https://ieeexplore.ieee.org/document/11667722.
 
 5.We construct a new benchmark named FZDT, comprising 7230 IR images from diverse scenes with fuzzy semantic text annotations. Extensive experiments reveal that the proposed Text-IRSTD outperforms state-ofthe-art methods in both detection performance and generalization to unseen scenarios.
 ## Framework of Text-IRSTD
-![Framework of Text-IRSTD](https://github.com/ActCVLab/Text-IRSTD/blob/main/Fig/framework.png)
+![Framework of Text-IRSTD](https://github.com/ActCVLab/Text-IRSTD_TGRS/blob/main/Fig/Text-IRSTD-14.jpg)
 ## Visual
-![Visual](https://github.com/ActCVLab/Text-IRSTD/blob/main/Fig/visual.png)
+![Visual](https://github.com/ActCVLab/Text-IRSTD_TGRS/blob/main/Fig/visual-1.jpg)
 ## Requirements
 ```
 conda create -n text python=3.8
