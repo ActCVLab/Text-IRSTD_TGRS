@@ -2,13 +2,15 @@
 Paper: https://ieeexplore.ieee.org/document/10937752, 
 https://ieeexplore.ieee.org/document/11667722.
 ## Contributions
-1.We introduce a novel approach leveraging semantic text to guide infrared small target detection, called Text-IRSTD. It innovatively expands classical IRSTD to text-guided IRSTD, providing a new research idea.
+1.We propose a novel approach called Text-IRSTD, which introduces fuzzy semantic text prompts to overcome the performance bottleneck of existing IRSTD methods that rely solely on visual information. To the best of our knowledge, this is among the earliest attempts to incorporate fuzzy text prompts into IRSTD, offering a new research perspective for numerous related fields.
 
-2.We devise a novel fuzzy semantic text prompt to accommodate ambiguous target categories.
+2.A novel fuzzy semantic text prompt is devised to accommodate ambiguous IR small target categories, providing more proper text–image associations that facilitate clutter suppression and target contour recovery.
 
-3.We propose a progressive cross-modal semantic interaction decoder (PCSID) to facilitate information fusion between texts and images.
+3.We propose a text-guided convolutional neural network(CNN)-Mamba dual-branch encoder, TCMHE, which utilizes semantic text guidance to extract key features of targets from both global and local domains.
 
-4.We construct a new benchmark consisting of 2,755 infrared images of different scenarios with fuzzy semantic textual annotations, called FZDT.
+4.A progressive text–image semantic interaction decoder called PCSID is proposed, which utilizes fuzzy text prompts to guide contextual feature aggregation and multidimensional refinement of feature maps.
+
+5.We construct a new benchmark named FZDT, comprising 7230 IR images from diverse scenes with fuzzy semantic text annotations. Extensive experiments reveal that the proposed Text-IRSTD outperforms state-ofthe-art methods in both detection performance and generalization to unseen scenarios.
 ## Framework of Text-IRSTD
 ![Framework of Text-IRSTD](https://github.com/ActCVLab/Text-IRSTD/blob/main/Fig/framework.png)
 ## Visual
