@@ -4,7 +4,7 @@ https://ieeexplore.ieee.org/document/11667722.
 ## Contributions
 1.We propose a novel approach called Text-IRSTD, which introduces fuzzy semantic text prompts to overcome the performance bottleneck of existing IRSTD methods that rely solely on visual information. To the best of our knowledge, this is among the earliest attempts to incorporate fuzzy text prompts into IRSTD, offering a new research perspective for numerous related fields.
 
-2.A novel fuzzy semantic text prompt is devised to accommodate ambiguous IR small target categories, providing more proper text–image associations that facilitate clutter suppression and target contour recovery.
+2.A novel fuzzy semantic text prompt is devised to accommodate ambiguous IR small target categories, providing more proper text–image associations that facilitate clutter suppression and target contour recovery.
 
 3.We propose a text-guided convolutional neural network(CNN)-Mamba dual-branch encoder, TCMHE, which utilizes semantic text guidance to extract key features of targets from both global and local domains.
 
