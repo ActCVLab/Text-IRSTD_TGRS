@@ -74,6 +74,9 @@ python train_text.py
 ```
 python test_text.py
 ```
+## Model weight
+You can download the model weights:
+[Text-IRSTD_TGRS](https://pan.quark.cn/s/2dd733f0db5a).提取密码:qtpq.
 ## Citation
 If you use this code, please kindly cite our paper:
 ```
